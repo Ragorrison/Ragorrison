@@ -23,7 +23,6 @@ Construyo pipelines de datos a escala en la nube y aprendo a convertir esos dato
 
 | Proyecto | Qué demuestra | Estado |
 |---|---|---|
-| [Casos de estudio en análisis de datos](https://github.com/Ragorrison/CASOS-DE-ESTUDIO) | Limpieza, análisis exploratorio y visualización con Python y pandas | ✅ Activo |
 | Motor de ingesta incremental (CDC) | Detección de inserts, updates y deletes entre versiones de tablas Delta; watermarks y particionamiento | 🔨 En construcción |  
 | Pronóstico de demanda e inventarios | Series de tiempo y ML aplicado a decisiones de inventario, comparado contra línea base | 🔨 En construcción |
 | Asistente de IA sobre datos | RAG y agentes con evaluación de calidad de respuestas | 🗓️ Próximamente |
